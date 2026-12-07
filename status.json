@@ -1,52 +1,53 @@
 {
-  "generated_at": "2026-12-06T19:00:36.848186+00:00",
-  "overall": "up",
+  "generated_at": "2026-12-07T01:07:45.145467+00:00",
+  "overall": "down",
   "services": [
     {
       "name": "Homepage",
       "url": "https://homepage.khennig.com/",
-      "up": true,
-      "http_code": 403,
-      "latency_ms": 235,
+      "up": false,
+      "http_code": null,
+      "latency_ms": 12101,
       "description": "Dashboard endpoint behind the reverse proxy",
-      "status_text": "Reachable; endpoint requires a browser/session",
-      "error": "HTTP response"
+      "status_text": "No HTTP response",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "Cameras / Frigate",
       "url": "https://cam.khennig.com/",
-      "up": true,
-      "http_code": 403,
-      "latency_ms": 222,
+      "up": false,
+      "http_code": null,
+      "latency_ms": 12066,
       "description": "Camera portal and Frigate access point",
-      "status_text": "Reachable; endpoint requires a browser/session",
-      "error": "HTTP response"
+      "status_text": "No HTTP response",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "Home Assistant",
       "url": "https://ha.khennig.com/",
-      "up": true,
-      "http_code": 403,
-      "latency_ms": 214,
+      "up": false,
+      "http_code": null,
+      "latency_ms": 12016,
       "description": "Home Assistant external endpoint",
-      "status_text": "Reachable; endpoint requires a browser/session",
-      "error": "HTTP response"
+      "status_text": "No HTTP response",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "Speedtest Tracker",
       "url": "https://speedtest.khennig.com/",
-      "up": true,
-      "http_code": 200,
-      "latency_ms": 1153,
+      "up": false,
+      "http_code": null,
+      "latency_ms": 12063,
       "description": "Speedtest results and API site",
-      "status_text": "Reachable; endpoint allows automated access"
+      "status_text": "No HTTP response",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "Public website",
       "url": "https://khennig.com/",
       "up": true,
       "http_code": 200,
-      "latency_ms": 224,
+      "latency_ms": 107,
       "description": "GitHub Pages public site",
       "status_text": "Reachable; endpoint allows automated access"
     }
