@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:58:23.527498+00:00",
+  "generated_at": "2026-12-11T01:19:02.608615+00:00",
   "overall": "down",
   "services": [
     {
@@ -7,7 +7,7 @@
       "url": "https://homepage.khennig.com/",
       "up": false,
       "http_code": null,
-      "latency_ms": 12056,
+      "latency_ms": 12072,
       "description": "Dashboard endpoint behind the reverse proxy",
       "status_text": "No HTTP response",
       "error": "<urlopen error timed out>"
@@ -17,7 +17,7 @@
       "url": "https://cam.khennig.com/",
       "up": false,
       "http_code": null,
-      "latency_ms": 12032,
+      "latency_ms": 12059,
       "description": "Camera portal and Frigate access point",
       "status_text": "No HTTP response",
       "error": "<urlopen error timed out>"
@@ -27,7 +27,7 @@
       "url": "https://ha.khennig.com/",
       "up": false,
       "http_code": null,
-      "latency_ms": 12057,
+      "latency_ms": 12077,
       "description": "Home Assistant external endpoint",
       "status_text": "No HTTP response",
       "error": "<urlopen error timed out>"
@@ -37,7 +37,7 @@
       "url": "https://speedtest.khennig.com/",
       "up": false,
       "http_code": null,
-      "latency_ms": 12021,
+      "latency_ms": 12132,
       "description": "Speedtest results and API site",
       "status_text": "No HTTP response",
       "error": "<urlopen error timed out>"
@@ -47,7 +47,7 @@
       "url": "https://khennig.com/",
       "up": true,
       "http_code": 200,
-      "latency_ms": 88,
+      "latency_ms": 408,
       "description": "GitHub Pages public site",
       "status_text": "Reachable; endpoint allows automated access"
     }
