@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:41:45.570912+00:00",
+  "generated_at": "2026-12-16T07:29:01.439130+00:00",
   "overall": "down",
   "services": [
     {
@@ -7,47 +7,47 @@
       "url": "https://homepage.khennig.com/",
       "up": false,
       "http_code": null,
-      "latency_ms": 12054,
+      "latency_ms": 5256,
       "description": "Dashboard endpoint behind the reverse proxy",
       "status_text": "No HTTP response",
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [Errno 113] No route to host>"
     },
     {
       "name": "Cameras / Frigate",
       "url": "https://cam.khennig.com/",
       "up": false,
       "http_code": null,
-      "latency_ms": 12074,
+      "latency_ms": 132,
       "description": "Camera portal and Frigate access point",
       "status_text": "No HTTP response",
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [Errno 113] No route to host>"
     },
     {
       "name": "Home Assistant",
       "url": "https://ha.khennig.com/",
       "up": false,
       "http_code": null,
-      "latency_ms": 12073,
+      "latency_ms": 95,
       "description": "Home Assistant external endpoint",
       "status_text": "No HTTP response",
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [Errno 113] No route to host>"
     },
     {
       "name": "Speedtest Tracker",
       "url": "https://speedtest.khennig.com/",
       "up": false,
       "http_code": null,
-      "latency_ms": 12068,
+      "latency_ms": 92,
       "description": "Speedtest results and API site",
       "status_text": "No HTTP response",
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [Errno 113] No route to host>"
     },
     {
       "name": "Public website",
       "url": "https://khennig.com/",
       "up": true,
       "http_code": 200,
-      "latency_ms": 162,
+      "latency_ms": 154,
       "description": "GitHub Pages public site",
       "status_text": "Reachable; endpoint allows automated access"
     }
