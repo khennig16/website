@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:08:57.699562+00:00",
+  "generated_at": "2026-12-18T13:48:43.312750+00:00",
   "overall": "down",
   "services": [
     {
@@ -7,47 +7,47 @@
       "url": "https://homepage.khennig.com/",
       "up": false,
       "http_code": null,
-      "latency_ms": 12040,
+      "latency_ms": 5202,
       "description": "Dashboard endpoint behind the reverse proxy",
       "status_text": "No HTTP response",
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [Errno 113] No route to host>"
     },
     {
       "name": "Cameras / Frigate",
       "url": "https://cam.khennig.com/",
       "up": false,
       "http_code": null,
-      "latency_ms": 12048,
+      "latency_ms": 75,
       "description": "Camera portal and Frigate access point",
       "status_text": "No HTTP response",
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [Errno 113] No route to host>"
     },
     {
       "name": "Home Assistant",
       "url": "https://ha.khennig.com/",
       "up": false,
       "http_code": null,
-      "latency_ms": 12056,
+      "latency_ms": 45,
       "description": "Home Assistant external endpoint",
       "status_text": "No HTTP response",
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [Errno 113] No route to host>"
     },
     {
       "name": "Speedtest Tracker",
       "url": "https://speedtest.khennig.com/",
       "up": false,
       "http_code": null,
-      "latency_ms": 12075,
+      "latency_ms": 58,
       "description": "Speedtest results and API site",
       "status_text": "No HTTP response",
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error [Errno 113] No route to host>"
     },
     {
       "name": "Public website",
       "url": "https://khennig.com/",
       "up": true,
       "http_code": 200,
-      "latency_ms": 157,
+      "latency_ms": 95,
       "description": "GitHub Pages public site",
       "status_text": "Reachable; endpoint allows automated access"
     }
