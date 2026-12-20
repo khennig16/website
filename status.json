@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:50:46.946015+00:00",
+  "generated_at": "2026-12-20T17:59:58.856355+00:00",
   "overall": "down",
   "services": [
     {
@@ -7,47 +7,47 @@
       "url": "https://homepage.khennig.com/",
       "up": false,
       "http_code": null,
-      "latency_ms": 1187,
+      "latency_ms": 12053,
       "description": "Dashboard endpoint behind the reverse proxy",
       "status_text": "No HTTP response",
-      "error": "<urlopen error [Errno 113] No route to host>"
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "Cameras / Frigate",
       "url": "https://cam.khennig.com/",
       "up": false,
       "http_code": null,
-      "latency_ms": 130,
+      "latency_ms": 12048,
       "description": "Camera portal and Frigate access point",
       "status_text": "No HTTP response",
-      "error": "<urlopen error [Errno 113] No route to host>"
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "Home Assistant",
       "url": "https://ha.khennig.com/",
       "up": false,
       "http_code": null,
-      "latency_ms": 122,
+      "latency_ms": 12051,
       "description": "Home Assistant external endpoint",
       "status_text": "No HTTP response",
-      "error": "<urlopen error [Errno 113] No route to host>"
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "Speedtest Tracker",
       "url": "https://speedtest.khennig.com/",
       "up": false,
       "http_code": null,
-      "latency_ms": 94,
+      "latency_ms": 12060,
       "description": "Speedtest results and API site",
       "status_text": "No HTTP response",
-      "error": "<urlopen error [Errno 113] No route to host>"
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "Public website",
       "url": "https://khennig.com/",
       "up": true,
       "http_code": 200,
-      "latency_ms": 143,
+      "latency_ms": 127,
       "description": "GitHub Pages public site",
       "status_text": "Reachable; endpoint allows automated access"
     }
